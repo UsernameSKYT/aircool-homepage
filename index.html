@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AirCool - Premium Air Conditioners</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                    <circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="2"/>
+                    <path d="M16 6V16L22 22" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    <path d="M10 12C10 12 12 10 16 10C20 10 22 12 22 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    <path d="M10 18C10 18 12 16 16 16C20 16 22 18 22 18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+                <span>AirCool</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home" data-i18n="nav.home">홈</a></li>
+                <li><a href="#products" data-i18n="nav.products">제품</a></li>
+                <li><a href="#features" data-i18n="nav.features">기능</a></li>
+                <li><a href="#technology" data-i18n="nav.technology">기술</a></li>
+                <li><a href="#contact" data-i18n="nav.contact">문의</a></li>
+            </ul>
+            <div class="nav-right">
+                <div class="lang-switcher">
+                    <button class="lang-btn" id="langBtn">
+                        <span class="lang-flag">🇰🇷</span>
+                        <span class="lang-code">KO</span>
+                        <svg width="12" height="12" viewBox="0 0 12 12"><path d="M2 4L6 8L10 4" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+                    </button>
+                    <div class="lang-dropdown" id="langDropdown">
+                        <button data-lang="ko" class="lang-option active"><span class="lang-flag">🇰🇷</span> 한국어</button>
+                        <button data-lang="en" class="lang-option"><span class="lang-flag">🇺🇸</span> English</button>
+                        <button data-lang="ja" class="lang-option"><span class="lang-flag">🇯🇵</span> 日本語</button>
+                        <button data-lang="zh" class="lang-option"><span class="lang-flag">🇨🇳</span> 中文</button>
+                        <button data-lang="es" class="lang-option"><span class="lang-flag">🇪🇸</span> Español</button>
+                        <button data-lang="fr" class="lang-option"><span class="lang-flag">🇫🇷</span> Français</button>
+                    </div>
+                </div>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul>
+            <li><a href="#home" data-i18n="nav.home">홈</a></li>
+            <li><a href="#products" data-i18n="nav.products">제품</a></li>
+            <li><a href="#features" data-i18n="nav.features">기능</a></li>
+            <li><a href="#technology" data-i18n="nav.technology">기술</a></li>
+            <li><a href="#contact" data-i18n="nav.contact">문의</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <div class="gradient-mesh"></div>
+            <div class="noise-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge" data-i18n="hero.badge">2025 NEW COLLECTION</div>
+            <h1 class="hero-title">
+                <span data-i18n="hero.title1">새로운 기준의</span>
+                <span class="highlight" data-i18n="hero.title2">쾌적함</span>
+            </h1>
+            <p class="hero-subtitle" data-i18n="hero.subtitle">
+                첨단 인공지능 기술과 에너지 효율의 완벽한 조화. 
+                당신의 공간에 최적의 온도를 선사합니다.
+            </p>
+            <div class="hero-cta">
+                <a href="#products" class="btn btn-primary" data-i18n="hero.ctaPrimary">제품 보기</a>
+                <a href="#features" class="btn btn-secondary" data-i18n="hero.ctaSecondary">더 알아보기</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">40%</span>
+                    <span class="stat-label" data-i18n="hero.stat1">에너지 절약</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">0.1°C</span>
+                    <span class="stat-label" data-i18n="hero.stat2">정밀 온도 제어</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">18dB</span>
+                    <span class="stat-label" data-i18n="hero.stat3">저소음 설계</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="ac-unit">
+                <div class="ac-body">
+                    <div class="ac-display">
+                        <span class="ac-temp">24</span>
+                        <span class="ac-unit-temp">°C</span>
+                    </div>
+                    <div class="ac-led"></div>
+                    <div class="ac-vent">
+                        <div class="air-flow"></div>
+                        <div class="air-flow"></div>
+                        <div class="air-flow"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="floating-elements">
+                <div class="float-el float-1">❄️</div>
+                <div class="float-el float-2">💨</div>
+                <div class="float-el float-3">🌡️</div>
+                <div class="float-el float-4">✨</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-i18n="products.tag">PRODUCT LINEUP</span>
+                <h2 class="section-title" data-i18n="products.title">프리미엄 에어컨 시리즈</h2>
+                <p class="section-desc" data-i18n="products.desc">
+                    다양한 공간과 라이프스타일에 맞춘 최적의 솔루션을 만나보세요.
+                </p>
+            </div>
+            <div class="products-grid" id="productsGrid">
+                <!-- Products will be injected by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-i18n="features.tag">CORE FEATURES</span>
+                <h2 class="section-title" data-i18n="features.title">혁신적인 기술</h2>
+                <p class="section-desc" data-i18n="features.desc">
+                    AirCool만의 차별화된 기술로 완성하는 새로운 쾌적함
+                </p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <path d="M24 4V12M24 36V44M4 24H12M36 24H44M10.34 10.34L16.02 16.02M31.98 31.98L37.66 37.66M10.34 37.66L16.02 31.98M31.98 16.02L37.66 10.34" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                            <circle cx="24" cy="24" r="8" stroke="currentColor" stroke-width="2.5"/>
+                        </svg>
+                    </div>
+                    <h3 data-i18n="features.f1.title">AI 스마트 쿨링</h3>
+                    <p data-i18n="features.f1.desc">사용자의 생활 패턴을 학습하여 최적의 온도와 바람 세기를 자동으로 조절합니다.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <path d="M24 44C24 44 40 36 40 22C40 12 32 4 24 4C16 4 8 12 8 22C8 36 24 44 24 44Z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+                            <path d="M24 16V28M24 28L18 22M24 28L30 22" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3 data-i18n="features.f2.title">초절전 인버터</h3>
+                    <p data-i18n="features.f2.desc">최신 인버터 기술로 전력 소비를 최대 40% 절감하며 강력한 냉방 성능을 유지합니다.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <path d="M8 40V24C8 14 14 8 24 8C34 8 40 14 40 24V40" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                            <path d="M4 40H44" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                            <path d="M18 20H20M28 20H30M18 28H20M28 28H30" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 data-i18n="features.f3.title">초정음 설계</h3>
+                    <p data-i18n="features.f3.desc">18dB의 도서관 수준의 정숙함으로 수면 중에도 편안한 휴식을 보장합니다.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <circle cx="24" cy="24" r="18" stroke="currentColor" stroke-width="2.5"/>
+                            <path d="M24 14V24L30 30" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                            <path d="M24 8V10M24 38V40M8 24H10M38 24H40" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 data-i18n="features.f4.title">스마트 홈 연동</h3>
+                    <p data-i18n="features.f4.desc">스마트폰 앱으로 언제 어디서나 에어컨을 제어하고 에너지 사용량을 확인하세요.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <path d="M24 4L28 16H40L30 24L34 36L24 28L14 36L18 24L8 16H20L24 4Z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3 data-i18n="features.f5.title">5성급 공기 정화</h3>
+                    <p data-i18n="features.f5.desc">HEPA 필터와 이온 발생기로 미세먼지, 유해가스, 알레르기 유발 물질을 99.9% 제거합니다.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <path d="M12 40V20C12 12 18 6 24 6C30 6 36 12 36 20V40" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                            <path d="M6 40H42" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                            <path d="M24 6V2" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                            <path d="M20 32C20 34 22 36 24 36C26 36 28 34 28 32" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 data-i18n="features.f6.title">자동 세척 시스템</h3>
+                    <p data-i18n="features.f6.desc">사용 후 자동으로 내부를 건조·살균하여 곰팡이와 세균 번식을 원천 차단합니다.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Section -->
+    <section id="technology" class="technology">
+        <div class="container">
+            <div class="tech-content">
+                <div class="tech-text">
+                    <span class="section-tag" data-i18n="tech.tag">INNOVATION</span>
+                    <h2 class="section-title" data-i18n="tech.title">미래를 향한 기술</h2>
+                    <p data-i18n="tech.desc1">
+                        AirCool은 지속 가능한 미래를 위해 끊임없이 연구하고 innovating합니다. 
+                        우리의 차세대 냉매 기술은 기존 대비 온실가스 배출을 70% 감소시키며, 
+                        동등한 냉방 성능을 제공합니다.
+                    </p>
+                    <p data-i18n="tech.desc2">
+                        2030년까지 모든 제품을 탄소 중립으로 전환하는 것을 목표로, 
+                        친환경 소재와 재활용 가능한 부품을 적극적으로 도입하고 있습니다.
+                    </p>
+                    <div class="tech-specs">
+                        <div class="spec">
+                            <span class="spec-value">R-32</span>
+                            <span class="spec-label" data-i18n="tech.spec1">친환경 냉매</span>
+                        </div>
+                        <div class="spec">
+                            <span class="spec-value">A+++</span>
+                            <span class="spec-label" data-i18n="tech.spec2">에너지 등급</span>
+                        </div>
+                        <div class="spec">
+                            <span class="spec-value">10년</span>
+                            <span class="spec-label" data-i18n="tech.spec3">컴프레서 보증</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="tech-visual">
+                    <div class="tech-circle">
+                        <div class="tech-ring ring-1"></div>
+                        <div class="tech-ring ring-2"></div>
+                        <div class="tech-ring ring-3"></div>
+                        <div class="tech-center">
+                            <svg width="80" height="80" viewBox="0 0 80 80" fill="none">
+                                <path d="M40 10V30M40 50V70M10 40H30M50 40H70M18.78 18.78L32.92 32.92M47.08 47.08L61.22 61.22M18.78 61.22L32.92 47.08M47.08 32.92L61.22 18.78" stroke="white" stroke-width="3" stroke-linecap="round"/>
+                                <circle cx="40" cy="40" r="12" stroke="white" stroke-width="3"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-i18n="contact.tag">CONTACT US</span>
+                <h2 class="section-title" data-i18n="contact.title">문의하기</h2>
+                <p class="section-desc" data-i18n="contact.desc">
+                    제품에 대해 궁금한 점이 있으신가요? 전문 상담원이 도와드리겠습니다.
+                </p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M4 4H20C21.1 4 22 4.9 22 6V18C22 19.1 21.1 20 20 20H4C2.9 20 2 19.1 2 18V6C2 4.9 2.9 4 4 4Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M22 6L12 13L2 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4 data-i18n="contact.email">이메일</h4>
+                            <p>support@aircool.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M22 16.92V19.92C22 20.47 21.55 20.92 21 20.92C11.06 20.92 3.08 12.94 3.08 3C3.08 2.45 3.53 2 4.08 2H7.08C7.63 2 8.08 2.45 8.08 3C8.08 4.24 8.3 5.45 8.72 6.58C8.84 6.91 8.76 7.28 8.5 7.54L6.36 9.68C8.18 13.22 11.28 16.32 14.82 18.14L16.96 16C17.22 15.74 17.59 15.66 17.92 15.78C19.05 16.2 20.26 16.42 21.5 16.42C22.05 16.42 22.5 16.87 22.5 17.42L22 16.92Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4 data-i18n="contact.phone">전화</h4>
+                            <p>1588-0000</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M21 10C21 17 12 23 12 23C12 23 3 17 3 10C3 5.03 7.03 1 12 1C16.97 1 21 5.03 21 10Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4 data-i18n="contact.address">주소</h4>
+                            <p>서울특별시 강남구 테헤란로 123</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name" data-i18n="form.name">이름</label>
+                        <input type="text" id="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email" data-i18n="form.email">이메일</label>
+                        <input type="email" id="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message" data-i18n="form.message">메시지</label>
+                        <textarea id="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full" data-i18n="form.submit">보내기</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="2"/>
+                            <path d="M16 6V16L22 22" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                        <span>AirCool</span>
+                    </a>
+                    <p data-i18n="footer.desc">최고의 기술로 완성하는 완벽한 실내 환경. AirCool이 함께합니다.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4 data-i18n="footer.products">제품</h4>
+                        <ul>
+                            <li><a href="#" data-i18n="footer.wall">벽걸이형</a></li>
+                            <li><a href="#" data-i18n="footer.stand">스탠드형</a></li>
+                            <li><a href="#" data-i18n="footer.system">시스템 에어컨</a></li>
+                            <li><a href="#" data-i18n="footer.window">창문형</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4 data-i18n="footer.support">고객지원</h4>
+                        <ul>
+                            <li><a href="#" data-i18n="footer.manual">사용 설명서</a></li>
+                            <li><a href="#" data-i18n="footer.faq">자주 묻는 질문</a></li>
+                            <li><a href="#" data-i18n="footer.warranty">보증 안내</a></li>
+                            <li><a href="#" data-i18n="footer.service">서비스 예약</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4 data-i18n="footer.company">회사</h4>
+                        <ul>
+                            <li><a href="#" data-i18n="footer.about">회사 소개</a></li>
+                            <li><a href="#" data-i18n="footer.careers">채용</a></li>
+                            <li><a href="#" data-i18n="footer.news">뉴스룸</a></li>
+                            <li><a href="#" data-i18n="footer.sustainability">지속가능성</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 AirCool. <span data-i18n="footer.rights">All rights reserved.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/i18n.js"></script>
+    <script src="js/products.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
